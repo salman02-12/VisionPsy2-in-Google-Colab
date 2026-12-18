@@ -2,7 +2,7 @@
 
 This repository provides a fast, easy-to-use Google Colab notebook for running **QVAC VisionPsy2** (`qvac/VisionPsy2-490M` and `qvac/VisionPsy2-850M`). Built on a compact vision-language architecture powered by Hugging Face `transformers`, it lets you extract structured JSON from receipts, run full-text OCR, analyze charts, hold multi-turn conversations about an image, and compare multiple images side-by-side—running smoothly on a free Google Colab T4 GPU (or even CPU).
 
-**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=soon)
+**🎥 Watch the Tutorial:** [How to Use](https://www.youtube.com/watch?v=SGlQsYfWMZM)
 
 **🚀 Run in Colab:** [Open Google Colab Notebook](https://colab.research.google.com/drive/1ARLtsj1Ba3_BHwReH0yPcXzYL5s0NenF?usp=sharing)
 
